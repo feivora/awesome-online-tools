@@ -3322,6 +3322,14 @@
     "featured": false
   },
   {
+    "name": "Europe Strike Calendar",
+    "url": "https://esim.feivora.com/en/europe-strike-calendar/",
+    "description": "Lists announced train, metro and airport strikes in selected European cities, with a source for each and a calendar feed you can subscribe to.",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
